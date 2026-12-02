@@ -1,0 +1,17 @@
+JANE SMITH
+Data Analyst | jane.smith@example.test | Denver, CO
+
+SUMMARY
+Analyst with 4 years of experience translating business data into operational insights.
+
+SKILLS
+SQL, Python, pandas, Excel, Tableau, Power BI, statistics
+
+EXPERIENCE
+Data Analyst, Clearview Analytics (2022-2025)
+- Created Python and SQL data-cleaning workflows.
+- Built Tableau dashboards and presented findings to stakeholders.
+- Used statistical analysis to identify customer retention trends.
+
+EDUCATION
+B.A. Economics, Sample College, 2021

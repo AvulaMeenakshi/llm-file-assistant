@@ -1,0 +1,17 @@
+OLIVER BROWN
+Business Analyst | oliver.brown@example.test | Phoenix, AZ
+
+SUMMARY
+Business analyst with 7 years of experience in process improvement and requirements.
+
+SKILLS
+Requirements gathering, user stories, Jira, Excel, SQL, BPMN, stakeholder management
+
+EXPERIENCE
+Senior Business Analyst, Redstone Group (2018-2025)
+- Facilitated workshops and documented business requirements.
+- Wrote user stories and acceptance criteria for delivery teams.
+- Used SQL and Excel to validate operational reports.
+
+EDUCATION
+B.B.A. Management, Example University, 2017

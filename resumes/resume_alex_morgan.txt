@@ -1,0 +1,17 @@
+ALEX MORGAN
+Cloud Engineer | alex.morgan@example.test | Raleigh, NC
+
+SUMMARY
+Cloud engineer with 6 years of experience in infrastructure automation and reliability.
+
+SKILLS
+AWS, Azure, Terraform, Kubernetes, Docker, Linux, Nodejs, CI/CD, monitoring
+
+EXPERIENCE
+Cloud Engineer, Summit Hosting (2019-2025)
+- Managed AWS infrastructure and Kubernetes workloads.
+- Automated provisioning with Terraform and shell scripts.
+- Improved monitoring, alerting, and incident response processes.
+
+EDUCATION
+B.S. Information Systems, Example Tech, 2018

@@ -1,0 +1,17 @@
+SARAH LEE
+Frontend Developer | sarah.lee@example.test | Portland, OR
+
+SUMMARY
+Frontend developer with 3 years of experience creating accessible web interfaces.
+
+SKILLS
+JavaScript, TypeScript, React, HTML, CSS, Jest, Git, REST APIs
+
+EXPERIENCE
+Frontend Developer, Bright Pixel (2022-2025)
+- Developed reusable React components and responsive interfaces.
+- Integrated frontend applications with REST APIs.
+- Improved accessibility and added automated UI tests.
+
+EDUCATION
+B.S. Digital Media, Fictional University, 2022

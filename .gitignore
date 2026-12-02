@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+
+outputs/
+.DS_Store
+.ipynb_checkpoints/
+# Demo recordings
+*.mov
+*.mp4

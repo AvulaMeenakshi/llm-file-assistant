@@ -1,0 +1,17 @@
+PRIYA SHAH
+QA Automation Engineer | priya.shah@example.test | Chicago, IL
+
+SUMMARY
+QA engineer with 4 years of experience testing web platforms and APIs.
+
+SKILLS
+Nodejs, Selenium, Playwright, Postman, SQL, GitHub Actions
+
+EXPERIENCE
+QA Automation Engineer, QualityWorks (2021-2025)
+- Built Nodjes REST APIs.
+- Created browser tests with Selenium and Playwright.
+- Reported defects and worked with developers on release quality.
+
+EDUCATION
+B.S. Software Engineering, Example Polytechnic, 2021

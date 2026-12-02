@@ -1,0 +1,17 @@
+MICHAEL CHEN
+Machine Learning Engineer | michael.chen@example.test | Boston, MA
+
+SUMMARY
+Machine learning engineer with 5 years of experience developing data products.
+
+SKILLS
+Python, scikit-learn, PyTorch, SQL, pandas, MLflow, AWS, model evaluation
+
+EXPERIENCE
+ML Engineer, Orchard Labs (2020-2025)
+- Trained and evaluated classification models using Python.
+- Built repeatable model pipelines and tracked experiments with MLflow.
+- Collaborated with product teams to deploy prediction services.
+
+EDUCATION
+M.S. Applied Mathematics, Sample Institute, 2020
